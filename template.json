@@ -11,7 +11,8 @@
     ".githooks/",
     ".just/",
     ".oxfmtrc.json",
-    ".oxlint/",
+    ".oxlint/base/",
+    ".oxlintrc.base.json",
     ".tools/",
     ".woodpecker/",
     "Dockerfile.node",
@@ -22,10 +23,5 @@
     "scripts/lib/",
     "scripts/sandbox.nu"
   ],
-  "review": [
-    ".oxlintrc.json",
-    "knip.json",
-    "pnpm-workspace.yaml",
-    "tsconfig.json"
-  ]
+  "review": ["knip.json", "pnpm-workspace.yaml", "tsconfig.json"]
 }
