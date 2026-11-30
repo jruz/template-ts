@@ -14,7 +14,7 @@
   "devDependencies": {
     "@oxlint/plugins": "1.93.0",
     "@tsconfig/strictest": "2.0.9",
-    "@types/bun": "1.4.4",
+    "@types/bun": "1.4.5",
     "knip": "6.45.1",
     "oxfmt": "0.78.0",
     "oxlint": "1.93.0",
@@ -22,7 +22,7 @@
     "typescript": "7.0.2"
   },
   "engines": {
-    "bun": "1.4.4",
+    "bun": "1.4.5",
     "node": "26.13.1",
     "pnpm": "12.21.0"
   }
