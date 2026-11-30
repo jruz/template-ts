@@ -1,10 +1,11 @@
 {
   "merge": [
     ".gitignore",
+    ".oxlintrc.json",
     "github-settings.json",
+    "justfile",
     "package.json",
-    "woodpecker-settings.yaml",
-    "justfile"
+    "woodpecker-settings.yaml"
   ],
   "replace": [
     ".envrc",
